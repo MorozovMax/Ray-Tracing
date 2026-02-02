@@ -1,0 +1,3 @@
+mode,tag,grain_nm,tgamma,kappa,teff,c_eq
+fixed,fixed t=2.4,100.0,2.4,,,
+fixed,fixed t=26.8,100.0,26.8,,,
